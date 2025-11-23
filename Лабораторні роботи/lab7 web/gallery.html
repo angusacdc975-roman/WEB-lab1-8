@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Завдання 2 та 3 - Галерея</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #fff;
+            margin: 0;
+            padding: 20px;
+        }
+
+        h1 {
+            border-bottom: 2px solid #ccc;
+            padding-bottom: 10px;
+        }
+
+        .gallery-desc {
+            margin-bottom: 30px;
+            color: #555;
+        }
+
+      
+        .gallery-container::after {
+            content: "";
+            display: table;
+            clear: both;
+        }
+
+       
+        .gallery-item {
+            box-sizing: border-box;
+            float: left;
+            padding: 15px;
+           
+            width: 33.333%; 
+            transition: transform 0.3s ease;
+        }
+
+        
+        .gallery-item img {
+            width: 100%;
+            height: auto;
+            display: block;
+            
+            filter: grayscale(100%);
+            transition: filter 0.3s ease;
+        }
+
+       
+        .item-content h3 {
+            font-size: 16px;
+            text-transform: uppercase;
+            margin: 10px 0 5px 0;
+        }
+
+        .item-content p {
+            font-size: 14px;
+            color: #666;
+            line-height: 1.4;
+            margin: 0;
+        }
+
+       
+        .gallery-item:hover {
+          
+            transform: translateY(-5px);
+        }
+
+        .gallery-item:hover img {
+           
+            filter: grayscale(0%);
+            cursor: pointer;
+        }
+
+      
+        
+     
+        @media screen and (max-width: 960px) {
+            .gallery-item {
+                width: 50%;
+            }
+        }
+
+        
+        @media screen and (max-width: 640px) {
+            .gallery-item {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <h1>My Gallery</h1>
+    <p class="gallery-desc">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Hic, quaerat?</p>
+
+    <div class="gallery-container">
+        
+        <div class="gallery-item">
+            <img src="ai-generated-8068865_1280.jpg" alt="Camera">
+            <div class="item-content">
+                <h3>Title Here</h3>
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Eligendi quisquam temporibus ipsam.</p>
+            </div>
+        </div>
+
+        <div class="gallery-item">
+            <img src="ai-generated-8719900_1280.png" alt="Nature">
+            <div class="item-content">
+                <h3>Title Here</h3>
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Eligendi quisquam temporibus ipsam.</p>
+            </div>
+        </div>
+
+        <div class="gallery-item">
+            <img src="man-7539808_1280.jpg" alt="Lens">
+            <div class="item-content">
+                <h3>Title Here</h3>
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Eligendi quisquam temporibus ipsam.</p>
+            </div>
+        </div>
+
+        <div class="gallery-item">
+            <img src="hulk-4698161_1280.jpg" alt="Forest">
+            <div class="item-content">
+                <h3>Title Here</h3>
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Eligendi quisquam temporibus ipsam.</p>
+            </div>
+        </div>
+
+        <div class="gallery-item">
+            <img src="superhero-7285736_1280.jpg" alt="Hand">
+            <div class="item-content">
+                <h3>Title Here</h3>
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Eligendi quisquam temporibus ipsam.</p>
+            </div>
+        </div>
+
+        <div class="gallery-item">
+            <img src="beautiful-1850396_1280.jpg" alt="Road">
+            <div class="item-content">
+                <h3>Title Here</h3>
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Eligendi quisquam temporibus ipsam.</p>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>

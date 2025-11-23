@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Завдання 2 - Псевдоелементи</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background-color: #f0f0f0;
+        }
+
+        
+        .image-container {
+            position: relative; 
+            width: 250px;       
+            height: 250px;
+           
+        }
+
+        
+        .image-container img {
+            display: block;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border: 5px solid white; 
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            
+            position: relative; 
+            z-index: 2;         
+        }
+
+        
+        .image-container::before,
+        .image-container::after {
+            content: '';        
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 280px;      
+            height: 280px;
+            transform: translate(-50%, -50%) rotate(45deg);
+            pointer-events: none;
+        }
+
+       
+        .image-container::before {
+            
+            border-top: 8px solid #ffb6c1;
+            border-right: 8px solid #ffb6c1;
+            z-index: 3; 
+        }
+
+      
+        .image-container::after {
+            
+            border-bottom: 8px solid #ffb6c1;
+            border-left: 8px solid #ffb6c1;
+            z-index: 1;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="image-container">
+        <img src="image.jpg" alt="Flowers">
+    </div>
+
+</body>
+</html>

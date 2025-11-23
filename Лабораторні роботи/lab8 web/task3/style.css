@@ -1,0 +1,175 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f0f2f5;
+    height: 100vh;
+}
+
+.email-container {
+    display: flex;
+    height: 100%;
+    overflow: hidden;
+}
+
+/* --- SIDEBAR --- */
+.sidebar {
+    background-color: #263238; /* Темний фон */
+    color: white;
+    width: 250px;
+    display: flex;
+    flex-direction: column;
+    transition: width 0.3s;
+}
+
+.user-profile {
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid #37474f;
+}
+
+.avatar {
+    width: 40px;
+    height: 40px;
+    background-color: #ffc107;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    color: #333;
+    margin-right: 15px;
+    flex-shrink: 0;
+}
+
+.user-info h3 {
+    margin: 0;
+    font-size: 16px;
+}
+
+.user-info span {
+    font-size: 12px;
+    color: #b0bec5;
+}
+
+.menu a {
+    display: flex;
+    align-items: center;
+    padding: 15px 20px;
+    color: #b0bec5;
+    text-decoration: none;
+    transition: background 0.2s;
+}
+
+.menu a:hover, .menu a.active {
+    background-color: #37474f;
+    color: white;
+}
+
+.menu i {
+    width: 25px;
+    font-size: 18px;
+}
+
+/* --- EMAIL LIST --- */
+.email-list {
+    flex: 1;
+    background-color: white;
+    overflow-y: auto; /* Скрол тільки для списку */
+}
+
+.email-item {
+    display: flex;
+    padding: 15px;
+    border-bottom: 1px solid #eee;
+    cursor: pointer;
+}
+
+.email-item:hover {
+    background-color: #fafafa;
+}
+
+.sender-avatar {
+    width: 40px;
+    height: 40px;
+    background-color: #2196f3;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    margin-right: 15px;
+    flex-shrink: 0;
+}
+
+.email-content {
+    flex: 1;
+    min-width: 0; /* ВАЖЛИВО для обрізання тексту */
+}
+
+.email-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 5px;
+}
+
+.sender-name {
+    font-weight: bold;
+    color: #333;
+}
+
+.email-date {
+    font-size: 12px;
+    color: #888;
+}
+
+.email-subject {
+    margin: 0 0 5px 0;
+    font-size: 14px;
+    color: #444;
+}
+
+/* Обрізання тексту трикрапками */
+.email-preview {
+    margin: 0;
+    font-size: 13px;
+    color: #777;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* --- MEDIA QUERIES --- */
+
+/* Mobile (< 600px) */
+@media (max-width: 600px) {
+    .sidebar {
+        width: 60px; /* Вузький сайдбар */
+    }
+
+    .user-info, .menu span {
+        display: none; /* Ховаємо текст */
+    }
+
+    .user-profile {
+        padding: 10px;
+        justify-content: center;
+    }
+
+    .avatar {
+        margin-right: 0;
+    }
+    
+    .menu a {
+        justify-content: center;
+        padding: 15px 0;
+    }
+}
+
+/* Tablet (600px - 768px) */
+@media (min-width: 600px) and (max-width: 768px) {
+    .sidebar {
+        width: 200px; /* Середній сайдбар */
+    }
+}

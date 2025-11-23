@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Завдання 1 - Ефект переплетення</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background-color: #f0f0f0;
+        }
+
+        .wrapper {
+            position: relative;
+            width: 400px;
+            height: 400px;
+        }
+
+       
+        .frame-part {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 280px;  
+            height: 280px; 
+            transform: translate(-50%, -50%) rotate(45deg);
+            pointer-events: none; 
+        }
+
+      
+        .frame-top {
+            border-top: 8px solid #ffb6c1;
+            border-right: 8px solid #ffb6c1;
+            z-index: 3;
+        }
+
+       
+        .frame-bottom {
+            border-bottom: 8px solid #ffb6c1;
+            border-left: 8px solid #ffb6c1;
+            z-index: 1; 
+        }
+
+        
+        .photo {
+            width: 250px;
+            height: 250px;
+            object-fit: cover;
+            border: 5px solid white; 
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            
+            z-index: 2; 
+        }
+    </style>
+</head>
+<body>
+
+    <div class="wrapper">
+        <div class="frame-part frame-bottom"></div>
+        
+        <img src="image.jpg" alt="Wedding rings" class="photo">
+        
+        <div class="frame-part frame-top"></div>
+    </div>
+
+</body>
+</html>

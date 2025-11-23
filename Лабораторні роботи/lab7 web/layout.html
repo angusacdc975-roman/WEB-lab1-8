@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Завдання 1 - Варіант 20</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f0f0f0;
+        }
+
+        
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 20px auto;
+            background-color: #fff;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+      
+        header, footer, main, aside, nav {
+            padding: 20px;
+            text-align: center;
+            box-sizing: border-box; 
+            border: 1px solid #fff; 
+        }
+
+        
+        header {
+            background-color: #8ab6d6;
+            color: white;
+            font-size: 24px;
+            font-weight: bold;
+            height: 100px;
+            line-height: 60px; 
+        }
+
+        
+        
+        main {
+            background-color: #a9cce3;
+            float: left;
+            width: 40%; 
+            height: 300px;
+        }
+
+        aside {
+            background-color: #a9cce3;
+            float: left;
+            width: 30%;
+            height: 300px;
+        }
+
+        nav {
+            background-color: #a9cce3;
+            float: left;
+            width: 30%;
+            height: 300px;
+        }
+
+       
+        footer {
+            background-color: #8ab6d6;
+            color: white;
+            clear: both; 
+            height: 80px;
+        }
+
+        
+        @media (max-width: 768px) {
+            main, aside, nav {
+                width: 100%; 
+                float: none;
+                height: auto;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            Заголовок
+        </header>
+
+        <main>
+            Вміст
+            <p>Основна інформація сторінки.</p>
+        </main>
+
+        <aside>
+            Додаткова секція
+            <p>Сайдбар.</p>
+        </aside>
+
+        <nav>
+            Меню
+            <ul>
+                <li>Пункт 1</li>
+                <li>Пункт 2</li>
+                <li>Пункт 3</li>
+            </ul>
+        </nav>
+
+        <footer>
+            Нижній колонтитул
+        </footer>
+    </div>
+
+</body>
+</html>

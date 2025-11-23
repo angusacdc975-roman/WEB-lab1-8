@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Завдання 4 та 5</title>
+    <style>
+        body { font-family: sans-serif; padding: 50px; background: #f9f9f9; }
+        h2 { border-bottom: 2px solid #ccc; padding-bottom: 10px; }
+
+        
+        .move-container {
+            width: 100%;
+            height: 60px;
+            background: #e0e0e0;
+            position: relative;
+            overflow: hidden;
+            border-radius: 4px;
+            margin-bottom: 50px;
+        }
+
+        .moving-block {
+            width: 50px;
+            height: 50px;
+            background-color: #0d6efd;
+            position: absolute;
+            top: 5px;
+            border-radius: 4px;
+            
+            
+            animation: moveRight 3s linear infinite;
+        }
+
+        @keyframes moveRight {
+            0% { left: -60px; }  
+            100% { left: 100%; } 
+        }
+
+        
+        .spinner-container {
+            display: flex;
+            justify-content: center;
+        }
+
+        .rotating-arrow {
+            width: 50px;
+            height: 50px;
+            border: 4px solid transparent;
+            border-top: 4px solid #00cba9; 
+            border-right: 4px solid #00cba9;
+            border-radius: 50%; 
+            
+            
+            animation: spin 1s linear infinite;
+        }
+
+        
+        .rotating-arrow::after {
+            content: '';
+            position: absolute;
+            top: 4px;
+            right: 4px;
+            border-width: 6px;
+            border-style: solid;
+            border-color: transparent transparent #00cba9 transparent;
+            transform: rotate(45deg);
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Завдання 4: Блок, що рухається</h2>
+    <div class="move-container">
+        <div class="moving-block"></div>
+    </div>
+
+    <h2>Завдання 5: Стрілка, що крутиться</h2>
+    <div class="spinner-container">
+        <div class="rotating-arrow"></div>
+    </div>
+
+</body>
+</html>

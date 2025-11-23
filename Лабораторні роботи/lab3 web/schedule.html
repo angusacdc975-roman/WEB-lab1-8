@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Завдання 2 - Розклад</title>
+    <style>
+        body { font-family: sans-serif; }
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            max-width: 800px;
+        }
+        th, td {
+            border: 1px solid black;
+            padding: 8px;
+            text-align: center;
+        }
+        th { background-color: #eee; }
+        
+        .subject { font-weight: bold; }
+        .teacher { font-style: italic; font-size: 0.9em; }
+    </style>
+</head>
+<body>
+
+    <h2>Розклад занять (Понеділок)</h2>
+
+    <table>
+        <caption>Мій розклад</caption> <thead>
+            <tr>
+                <th>День</th>
+                <th>Пара</th>
+                <th>Тиждень</th>
+                <th>Дисципліна, викладач</th>
+                <th>Ауд.</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td rowspan="6">Понеділок</td>
+                <td rowspan="2">1</td> <td>1 (Чисельник)</td>
+                <td>
+                    <div class="subject">Організація БД</div>
+                    <div class="teacher">Штокало</div>
+                </td>
+                <td>315</td>
+            </tr>
+            <tr>
+                <td>2 (Знаменник)</td>
+                <td>
+                    <div class="subject">БЖД</div>
+                    <div class="teacher">Брояк</div>
+                </td>
+                <td>205</td>
+            </tr>
+
+            <tr>
+                <td rowspan="2">2</td>
+                <td>1</td>
+                <td>
+                    <div class="subject">Програмне забезпечення</div>
+                    <div class="teacher">Лісовий</div>
+                </td>
+                <td>103</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>-</td> <td>-</td>
+            </tr>
+
+            <tr>
+                <td rowspan="2">3</td>
+                <td>1</td>
+                <td>
+                    <div class="subject">Веб-технології</div>
+                    <div class="teacher">Викладач</div>
+                </td>
+                <td>201</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>
+                   <div class="subject">Фізкультура</div>
+                </td>
+                <td>Спортзал</td>
+            </tr>
+        </tbody>
+    </table>
+
+</body>
+</html>

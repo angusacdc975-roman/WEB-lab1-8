@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Завдання 2 - Стулки</title>
+    <style>
+        body { font-family: sans-serif; display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0; background: #f4f4f4; }
+
+        .container {
+            position: relative;
+            width: 300px;
+            height: 150px;
+            background-color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden; 
+            cursor: pointer;
+            box-shadow: 0 0 10px rgba(0,0,0,0.2);
+        }
+
+        .text {
+            font-size: 24px;
+            font-weight: bold;
+            color: #333;
+            z-index: 1; 
+        }
+
+        
+        .door {
+            position: absolute;
+            top: 0;
+            width: 50%; 
+            height: 100%;
+            background-color: #800080; 
+            z-index: 2;
+            
+            
+            transition: width 0s; 
+        }
+
+        .door-left { left: 0; border-right: 1px solid #600060; }
+        .door-right { right: 0; }
+
+       
+        .container:hover .door {
+            width: 0;
+            
+            
+            transition: width 2s ease-in-out; 
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="text">HELLO</div>
+        <div class="door door-left"></div>
+        <div class="door door-right"></div>
+    </div>
+</body>
+</html>

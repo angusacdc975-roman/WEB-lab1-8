@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Task 3 - To Do List</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+        }
+        
+        h2 {
+            background-color: #f2f2f2;
+            padding: 10px;
+            margin: 0;
+            text-align: center;
+            border-bottom: 1px solid #ccc;
+        }
+
+        ul.todo {
+            list-style-type: none;
+            padding: 0;
+            width: 300px;
+            margin: 20px auto;
+            border: 1px solid #ddd;
+        }
+
+        ul.todo li {
+            padding: 10px 15px;
+            position: relative;
+            cursor: pointer;
+        }
+
+       
+        ul.todo li:nth-child(odd) {
+            background-color: #B3E5FC; 
+        }
+
+       
+        ul.todo li:nth-child(even) {
+            background-color: #81D4FA;
+        }
+
+      
+        ul.todo li.checked {
+            background-color: #E0E0E0 !important; 
+            text-decoration: line-through; 
+            color: #555;
+        }
+
+     
+        .box { margin-right: 10px; font-size: 1.2em; }
+        
+ 
+        .close {
+            position: absolute;
+            right: 15px;
+            color: red;
+            font-weight: bold;
+            font-size: 1.2em;
+        }
+
+        .close:hover {
+            color: darkred;
+        }
+    </style>
+</head>
+<body>
+
+    <ul class="todo">
+        <li><h2>My To Do List</h2></li>
+        
+        <li>
+            <span class="box">&#9744;</span> Hit the gym 
+            <span class="close">&times;</span>
+        </li>
+        
+        <li>
+            <span class="box">&#9744;</span> Pay bills 
+            <span class="close">&times;</span>
+        </li>
+
+        <li class="checked">
+            <span class="box">&#9745;</span> Meet John 
+            <span class="close">&times;</span>
+        </li>
+
+        <li class="checked">
+            <span class="box">&#9745;</span> Buy eggs 
+            <span class="close">&times;</span>
+        </li>
+
+        <li>
+            <span class="box">&#9744;</span> Read a book 
+            <span class="close">&times;</span>
+        </li>
+
+        <li>
+            <span class="box">&#9744;</span> Organize office 
+            <span class="close">&times;</span>
+        </li>
+        
+         <li>
+            <span class="box">&#9744;</span> Eat dinner 
+            <span class="close">&times;</span>
+        </li>
+
+        <li>
+            <span class="box">&#9744;</span> Buy apples 
+            <span class="close">&times;</span>
+        </li>
+        
+        <li>
+            <span class="box">&#9744;</span> Meet Georg 
+            <span class="close">&times;</span>
+        </li>
+
+        <li class="checked">
+            <span class="box">&#9745;</span> Feed the cat 
+            <span class="close">&times;</span>
+        </li>
+        
+        <li>
+            <span class="box">&#9744;</span> Write a letter 
+            <span class="close">&times;</span>
+        </li>
+        
+        <li>
+            <span class="box">&#9744;</span> Run 1 km 
+            <span class="close">&times;</span>
+        </li>
+    </ul>
+
+</body>
+</html>

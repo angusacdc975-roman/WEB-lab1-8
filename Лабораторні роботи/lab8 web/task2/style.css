@@ -1,0 +1,100 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* --- HEADER --- */
+.main-header {
+    background-color: #333;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* --- NAV --- */
+.main-nav {
+    background-color: #ddd;
+    display: flex;
+    flex-direction: column; /* За замовчуванням вертикально */
+}
+
+.main-nav a {
+    text-decoration: none;
+    color: #333;
+    padding: 15px;
+    text-align: center;
+    border-bottom: 1px solid #ccc;
+}
+
+.main-nav a:hover {
+    background-color: #bbb;
+}
+
+/* --- MAIN WRAPPER --- */
+.wrapper {
+    display: flex;
+    flex-direction: column; /* Вертикально */
+    flex: 1; /* Розтягує блок, притискаючи футер до низу */
+}
+
+.content {
+    padding: 20px;
+}
+
+.sidebar {
+    background-color: #f9f9f9;
+    padding: 20px;
+    border-top: 1px solid #ddd;
+}
+
+/* --- FOOTER --- */
+.main-footer {
+    background-color: #ddd;
+    text-align: center;
+    padding: 15px;
+    margin-top: auto;
+}
+
+/* --- TABLET (400px - 768px) --- */
+@media (min-width: 400px) {
+    .main-nav {
+        flex-direction: row; /* Меню в рядок */
+        justify-content: center;
+    }
+    
+    .main-nav a {
+        border-bottom: none;
+        flex: 1; /* Рівномірний розподіл */
+    }
+}
+
+/* --- DESKTOP (> 768px) --- */
+@media (min-width: 768px) {
+    .wrapper {
+        flex-direction: row; /* Контент і Сайдбар в рядок */
+        max-width: 1200px;
+        margin: 0 auto;
+        width: 100%;
+    }
+
+    .content {
+        flex: 3; /* Контент ширший (75%) */
+    }
+
+    .sidebar {
+        flex: 1; /* Сайдбар вужчий (25%) */
+        border-top: none;
+        border-left: 1px solid #ddd;
+        
+        /* Sticky ефект */
+        position: sticky;
+        top: 0;
+        height: fit-content;
+    }
+}
